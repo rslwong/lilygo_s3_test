@@ -1,0 +1,8 @@
+# Claude Code session data
+.claude/
+
+# Downloaded toolchain and libraries (rebuilt with `make deps`)
+arduino/
+
+# Compiled artifacts
+build/
